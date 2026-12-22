@@ -7,4 +7,5 @@
 - Refactored the publish script.
 
 ### Refactor 
-- Overhaul project structure and update dependencies
+- Overhaul project structure and update dependencies.
+- Overhaul CV, projects, and pages structure with new content and improved layout.
