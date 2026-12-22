@@ -1,13 +1,22 @@
 ---
 layout: page
 title: Resume
+subtitle: Experience, education, and certifications
 permalink: /resume/
-resource: true
-latest_posts:
-  enabled: true
-  limit: 5# leave blank to include all the blog posts
-description: "Niklas Nilsson - Curriculum vitae"
+category: Links
+last_modified_at: 2026-12-22
 ---
+
+{% contentfor header %}
+  {% include helper_breadcrumbs.html %}
+  {% include helper_page_header.html %}
+{% endcontentfor %}
+
+{% contentfor sidebar %}
+  {% include pages_sidebar.html %}
+{% endcontentfor %}
+
+<p class="lead">An overview of my professional experience in software engineering and team leadership, along with my education, licenses, and certifications. It highlights the roles and skills I have developed across the projects and organizations I have worked with.</p>
 
 <script>
   function JobDateDiff (start, end) {
@@ -28,28 +37,18 @@ description: "Niklas Nilsson - Curriculum vitae"
   }
 </script>
 
-<header class="mb-3">
-    <hr>
-    <h4>Curriculum vitae</h4>
-    <hr>
-</header>
-
-<p class="my-4 fs-5">
-    Some highĺights below; for full CV check my <a href="https://www.linkedin.com/in/niklas-nson/">LinkedIn</a>.
-</p>
-
-##### Experience
+<h1 class="fs-3 fw-bold">Experience</h1>
 <hr>
 
 <ul class="list-group list-group-flush">
     {% for entry in site.data.cv %}
-      <li class="list-group-item d-flex align-items-start">
+      <li class="list-group-item d-flex align-items-start mb-4 pt-4">
         <div class="me-4">
         <img width="48" src="/assets/img/{{ entry.logo }}">
         </div>
         <div>
-            <h5>{{ entry.title }}</h5>
-            <h6>{{ entry.company }}</h6>
+            <h1 class="fs-5 fw-bold">{{ entry.title }}</h1>
+            <h1 class="fs-6 fw-bold">{{ entry.company }}</h1>
 
             {%- assign jobStartDate = entry.start | date: "%F" -%}
             {%- assign jobEndDate = entry.end | default: 'now' | date: "%F" -%}
@@ -72,7 +71,7 @@ description: "Niklas Nilsson - Curriculum vitae"
 
 <ul class="list-group list-group-flush">
     {% for entry in site.data.certificate %}
-      <li class="list-group-item d-flex align-items-start">
+      <li class="list-group-item d-flex align-items-start mb-4 pt-4">
         <div class="me-4">
         <img width="48" src="/assets/img/{{ entry.logo }}">
         {%- assign issued_date = entry.issued | date: "%b, %Y" -%}
@@ -92,7 +91,7 @@ description: "Niklas Nilsson - Curriculum vitae"
 
 <ul class="list-group list-group-flush">
     {% for entry in site.data.education %}
-      <li class="list-group-item d-flex align-items-start">
+      <li class="list-group-item d-flex align-items-start mb-4 pt-4">
         <div class="me-4">
         <img width="48" src="/assets/img/{{ entry.logo }}">
         </div>

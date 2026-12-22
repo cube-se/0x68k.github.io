@@ -12,13 +12,13 @@ title: Home
     {% assign current_year = post_year %}
   {% endif %}
   <li class="list-unstyled">
-    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d %b' }}</time>
+    <time class="me-2" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d %b' }}</time>
     <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
   </li>
 {% endfor %}
 </ul>
 
-<h1 class="fs-5">Things I've Learned</h1>
+<h1 class="fs-5 pt-4">Things I've Learned</h1>
 <ul class="posts">
   <li>Life is short. Live with urgency!</li>
   <li>There is almost always more than one way to accomplish something!</li>
@@ -29,13 +29,13 @@ title: Home
   <li>Nobody asks “why” enough.</li>
 </ul>
 
-<h1 class="fs-5">Noteworthy Open Source Projects</h1>
+<h1 class="fs-5 pt-4">Noteworthy Open Source Projects</h1>
 <ul class="posts">
   <li><a href="https://github.com/cube-se/dotfiles">My current settings for Vim and Bash</a></li>
   <li><a href="https://github.com/cube-se/SDL2Bootstrap">SDL Bootstrap</a></li>
 </ul>
 
-<h1 class="fs-5">Selected Personal Projects</h1>
+<h1 class="fs-5 pt-4">Selected Personal Projects</h1>
 <ul class="posts">
   <li><a href="https://github.com/cube-se/68000asm">Learning assembler on the Amiga</a></li>
   <li><a href="https://github.com/cube-se/6510asm">Learning assembler on the Commodre 64</a></li>
