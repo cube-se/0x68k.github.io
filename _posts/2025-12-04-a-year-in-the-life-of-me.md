@@ -3,9 +3,6 @@ layout: post
 title: A year in the life of me
 categories: personal
 tags: fitness words
-latest_posts:
-   enabled: true
-   limit: 5
 ---
 So we are getting close to the end of the year, this has been a year with a lot of change for me and i was thinking it would be a good idea to summarize it and look at some of the hight light's.
 

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}" data-bs-theme="{{ site.bs_theme }}">
+{% include head.html %}
+
+<body class="">
+  <!-- Header -->
+  {% include header.html %}
+  <!-- Navbar -->
+  {% include navbar.html %}
+  <!-- Offcanvas -->
+  {% include offcanvas.html %}
+  <!-- Content -->
+  <div class="container-lg">
+    <main class="rounded text-body-emphasis p-4 bg-body-tertiary">
+      <div class="row my-2">
+        <div class="col-12">
+          <article>
+            <header>
+              {% include helper_breadcrumbs.html %}
+            </header>
+            <section id="content" class="row my-4">
+              <div class="col-12">
+                <h1 class="display-4 fw-bolder">{{ page.title }}</h1>
+                <p class="lead my-3">{{ page.lead }}</p>
+              </div>
+              {% unless page.sidebar == false %}
+              <div class="col-md-12 col-lg-8">
+                {% else %}
+                <div class="col-md-12 col-lg-8"></div>
+                {% endunless %}
+                {{ content }}
+              </div>
+              {% unless page.sidebar == false %}
+              <div class="col-md-12 col-lg-4">
+                <!-- Latest posts -->
+                <h6 class="text-uppercase border-bottom pb-3">Latest posts</h6>
+                {% include helper_latest_posts.html %}
+              {% endunless %}
+              </div>
+            </section>
+            <footer>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    {% include footer.html %}
+  </div>
+
+</html>
+
+{% include script.html %}

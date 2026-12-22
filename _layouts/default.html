@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}" data-bs-theme="{{ site.bs_theme }}">
+{% include head.html %}
+<!-- Body -->
+
+<body data-bs-spy="scroll">
+  <!-- Header -->
+  {% include header.html %}
+  <!-- Navbar -->
+  {% include navbar.html %}
+  <!-- Offcanvas -->
+  {% include offcanvas.html %}
+  <!-- Content -->
+  <div class="container-lg">
+    <main class="rounded text-body-emphasis p-4 bg-body-tertiary">
+      {{ content }}
+    </main>
+    {% include footer.html %}
+  </div>
+
+</html>
+
+{% include script.html %}

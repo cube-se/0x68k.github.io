@@ -3,9 +3,6 @@ layout: post
 title: Life retrospective
 categories: words
 tags: words diabetics life hyrox training
-latest_posts:
-   enabled: true
-   limit: 5
 ---
 
 I'm turning 51 today, thought it could be egood idea to look at life and where I'm at. I was diagnosed with diabetes in 2022/08, to be completely honest it came very unexpectedly then. Although today I can't understand how I couldn't understand based on the major and serious symptoms. Constant need to pee and thirst, loss of feeling in my feet and hands. Extreme craving for sugar and cookies.

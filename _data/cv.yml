@@ -1,11 +1,18 @@
+- title: "Product Owner and Integration Leader"
+  company: "Saab"
+  start: 2026-09-01
+  end:
+  description: "Product Owner and Integration Leader, connects product goals with the teams and systems needed to deliver themshape and prioritize the product backlog, clarify requirements, and help the team focus on work that brings the most value to users and the business."
+  logo: "company_logo_saab.jpeg"
+
 - title: "Team Leader"
   company: "Saab"
   start: 2025-06-01
-  end:
-  description: "XAMERA Dev assignment: Team Leader and Scrummaster"
+  end: 2026-09-01
+  description: "As Team Leader and Scrum Master on the XAMERA X+ assignment, I coordinated the team’s day-to-day work, facilitated planning and follow-up, and helped remove obstacles. I supported team members through mentoring and coaching, encouraged collaboration, and kept stakeholders informed about progress, priorities, and risks."
   logo: "company_logo_saab.jpeg"
 
-- title: "Team Leader / Developer"
+- title: "Team Leader and Developer"
   company: "Ericsson"
   start: 2020-08-01
   end: 2025-05-01

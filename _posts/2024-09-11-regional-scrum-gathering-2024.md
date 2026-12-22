@@ -3,9 +3,6 @@ layout: post
 title: Regional Scrum Gathering 2024
 categories: conferance scrumi agile coaching
 tags: scrum leadership teams projects
-latest_posts:
-   enabled: true
-   limit: 5
 ---
 <img width="450" class="rounded mx-auto d-block" src="/assets/img/regional-scrum-gathering-2024-1.JPG"/>
 

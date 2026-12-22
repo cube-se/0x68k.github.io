@@ -1,15 +1,12 @@
 ---
-layout: book-review
+layout: post
 title: Unix power tools
 categories: book-review
 tags: scripting linux unix
-latest_posts:
-   enabled: true
-   limit: 5
-image: unix_power_tools.jpg
-book_review:
-   title: Unix Power Tools
-   isbn: 0596003307
+#image: unix_power_tools.jpg
+#book_review:
+#   title: Unix Power Tools
+#   isbn: 0596003307
 ---
 With the growing popularity of Linux and the advent of Darwin, Unix has metamorphosed into something new and exciting. No longer perceived as a difficult operating system, more and more users are discovering the advantages of Unix for the first time. But whether you are a newcomer or a Unix power user, you'll find yourself thumbing through the goldmine of information in the new edition of Unix Power Tools to add to your store of knowledge. Want to try something new? Check this book first, and you're sure to find a tip or trick that will prevent you from learning things the hard way. The latest edition of this best-selling favorite is loaded with advice about almost every aspect of Unix, covering all the new technologies that users need to know. In addition to vital information on Linux, Darwin, and BSD, Unix Power Tools 3rd Edition now offers more coverage of bash, zsh, and other new shells, along with discussions about modern utilities and applications.
 
