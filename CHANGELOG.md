@@ -5,3 +5,6 @@
 ### Fixed
 - Updated the Gemfile and config file.
 - Refactored the publish script.
+
+### Refactor 
+- Overhaul project structure and update dependencies
