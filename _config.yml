@@ -26,11 +26,11 @@ url: https://0x68k.com/
 baseurl: /
 title: Niklas Hilding
 email: niklas.hilding@0x68k.com
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://0x68k.com" # the base hostname & protocol for your site, e.g. http://example.com
-description: >- # the ">" symbol means to ignore newlines until "keywords:"
-  The personal website and blog of Niklas Nilsson.
-keywords: amiga git jekyll bash open-source conferance teamlead vim psychology management assembler retro
+baseurl: '/' # the subpath of your site, e.g. /blog
+url: 'https://0x68k.com' # the base hostname & protocol for your site, e.g. http://example.com
+description: >- # the '>' symbol means to ignore newlines until 'keywords:'
+  The personal website and blog of Niklas Hilding.
+keywords: amiga git jekyll bash open-source conference teamlead vim psychology management assembler retro
 navbar_fixed: false
 footer_fixed: false
 bs_theme: light #
@@ -44,7 +44,7 @@ highlighter: rouge
 kramdown:
   input: GFM
   syntax_highlighter_opts:
-    css_class: "highlight"
+    css_class: 'highlight'
     span:
       line_numbers: false
     block:
@@ -55,6 +55,9 @@ plugins:
   - jekyll-archives
   - jekyll-sitemap
   - jekyll-seo-tag
+  - jekyll-contentblocks
+  - jekyll-keepachangelog
+  - liquid_pluralize
 
 gems:
   - jekyll-tagging-related_posts
@@ -90,7 +93,7 @@ feed:
 # -----------------------------------------------------------------------------
 defaults:
   - scope:
-      path: "assets"
+      path: 'assets'
     values:
       sitemap: false
 
@@ -111,6 +114,7 @@ include:
   - _pages
 
 exclude:
+  - .vscode/
   - .jekyll-cache/
   - gemfiles/
   - Gemfile

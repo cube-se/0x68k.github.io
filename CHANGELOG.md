@@ -1,0 +1,7 @@
+## [Unreleased]
+### Added
+- Changelog for tracking notable project changes.
+
+### Fixed
+- Updated the Gemfile and config file.
+- Refactored the publish script.
