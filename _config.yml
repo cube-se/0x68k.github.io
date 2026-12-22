@@ -24,16 +24,11 @@
 lang: en
 url: https://0x68k.com/
 baseurl: /
-title: Niklas Hilding
+title: "Niklas Hilding (0x68k.com)"
 email: niklas.hilding@0x68k.com
 baseurl: '/' # the subpath of your site, e.g. /blog
-url: 'https://0x68k.com' # the base hostname & protocol for your site, e.g. http://example.com
 description: >- # the '>' symbol means to ignore newlines until 'keywords:'
   The personal website and blog of Niklas Hilding.
-keywords: amiga git jekyll bash open-source conference teamlead vim psychology management assembler retro
-navbar_fixed: false
-footer_fixed: false
-bs_theme: light #
 
 # -----------------------------------------------------------------------------
 # Jekyll settings
@@ -69,14 +64,15 @@ jekyll-archives:
   enabled:
     - tags
     - categories
+
   layouts:
-    tag: tag-archive
-    category: category-archive
+    category: archive
+    tag: archive
+
   permalinks:
     tag: '/archives/tag/:name/'
     category: '/archives/category/:name/'
-  slug_mode: latin
-
+    slug_mode: latin
 # -----------------------------------------------------------------------------
 # Jekyll Feed
 # -----------------------------------------------------------------------------

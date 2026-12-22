@@ -1,16 +1,13 @@
 ---
-layout: book-review
+layout: post
 title: Teach yourself unix in a week
 categories: book-review
 tags: unix linux bash
-latest_posts:
-   enabled: true
-   limit: 5
-image: teach_yourself_unix_in_a_week.jpg
-book_review:
-   title: Teach yourself unix in a week
-   author: Dave Tylor
-   isbn: 0672304643
+#image: teach_yourself_unix_in_a_week.jpg
+#book_review:
+#   title: Teach yourself unix in a week
+#   author: Dave Tylor
+#   isbn: 0672304643
 ---
 In my current role, I manage several complex systems. To understand them better, I needed to update my knowledge of system administration. After all, it has been a couple of years since I attended university.
 

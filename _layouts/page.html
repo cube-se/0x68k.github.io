@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}" data-bs-theme="{{ site.bs_theme }}">
+{% include head.html %}
+<!-- Body -->
+
+<body data-bs-spy="scroll">
+  <!-- Header -->
+  {% include header.html %}
+  <!-- Navbar -->
+  {% include navbar.html %}
+  <!-- Offcanvas -->
+  {% include offcanvas.html %}
+
+  <div class="container-lg">
+    <main class="rounded text-body-emphasis p-4 bg-body-tertiary">
+      <div class="row my-2">
+        <div class="col-md-12 col-lg-8">
+          <article>
+            <header>
+              {% contentblock header %}
+            </header>
+            <section id="content">
+              {{ content }}
+            </section>
+            <footer>
+            </footer>
+          </article>
+        </div>
+        <div class="col-md-12 col-lg-4">
+          <sidebar>
+            {% contentblock sidebar %}
+          </sidebar>
+        </div>
+      </div>
+    </main>
+    {% include footer.html %}
+  </div>
+
+</html>
+
+{% include script.html %}

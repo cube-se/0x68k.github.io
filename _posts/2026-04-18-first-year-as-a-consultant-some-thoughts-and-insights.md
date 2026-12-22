@@ -3,10 +3,6 @@ layout: post
 title: First year as a consultant, some thoughts and insights
 categories: thoughts
 tags: words consult
-latest_posts: 
-   enabled: true
-   limit: 5
-image:
 ---
 
 It’s now been almost a year since I decided to leave my role at Ericsson in Linköping to try working as a consultant. At the time, it felt like a big step — stepping away from something familiar into something more uncertain. My choice of consulting firm was largely based on a feeling — a sense of belonging and alignment with the people I met. Looking back, that instinct turned out to be right.
