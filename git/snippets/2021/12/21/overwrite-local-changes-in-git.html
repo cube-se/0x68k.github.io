@@ -1,265 +1,387 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="light">
+<html lang="en" data-bs-theme="">
+<!-- Head -->
 
-  <!-- Head -->
-  <head>
-    <!-- Metadata  -->
-<!-- Standard metadata -->
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<meta name="author" content="">
-<meta name="description" content="The personal website and blog of Niklas Nilsson.">
+<head>
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
+  <script src="/assets/js/bootstrap.bundle.min.js"></script>
 
-  <meta name="keywords" content="amiga git jekyll bash open-source conferance teamlead vim psychology management assembler retro">
+  <!-- Icons -->
+  <link rel="stylesheet" href="/assets/css/bootstrap-icons.min.css">
 
+  <!-- Favicons -->
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="manifest" href="/site.webmanifest">
 
+  <!-- Meta and SEO -->
+  <title>Knots By Cube | knotsbycube.com</title>
+  <meta name="generator" content="Jekyll v4.4.1" />
+  <meta property="og:title" content="KnotsByCube.com" />
+  <meta property="og:locale" content="en" />
+  <meta name="description" content="The personal website and blog of Niklas Hilding." />
+  <meta property="og:description" content="The personal website and blog of Niklas Hilding." />
+  <link rel="canonical" href="https://0x68k.com/" />
+  <meta property="og:url" content="https://0x68k.com/" />
+  <meta property="og:site_name" content="Niklas Hilding (0x68k.com)" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"WebSite","description":"The personal website and blog of Niklas Hilding.","headline":"knotsbycube.com","name":"knotsbycube","url":"https://knotsbycube.com/"}</script>
 
+</head>
+<!-- Body -->
 
-
-<title>Niklas Hilding |Overwrite local changes in Git</title>
-
-<!-- Bootstrap -->
-<link rel="stylesheet" href="/assets/css/bootstrap.min.css">
-<script src="/assets/js/bootstrap.bundle.min.js"></script>
-
-<!-- Code Syntax Highlighting -->
-<link rel="stylesheet" href="/assets/css/borland.css">
-
-<!-- Icons -->
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-<link rel="stylesheet" href="/assets/css/bootstrap-icons.min.css">
-
-<!-- Begin Jekyll SEO tag v2.8.0 -->
-<title>Overwrite local changes in Git | Niklas Hilding</title>
-<meta name="generator" content="Jekyll v4.4.1" />
-<meta property="og:title" content="Overwrite local changes in Git" />
-<meta property="og:locale" content="en" />
-<meta name="description" content="If tyou need to discard all local changes and just reset overwrite everything with a copy from the rmeote branch this is the way to do it. For me it was needed with the gh-pages branch of this project, depinding on what machine i last worked on the head would differ from computer to computer so i just need to update the head avoiding having to do a merge and fix a lot of meaningless conflicts." />
-<meta property="og:description" content="If tyou need to discard all local changes and just reset overwrite everything with a copy from the rmeote branch this is the way to do it. For me it was needed with the gh-pages branch of this project, depinding on what machine i last worked on the head would differ from computer to computer so i just need to update the head avoiding having to do a merge and fix a lot of meaningless conflicts." />
-<link rel="canonical" href="https://0x68k.com/git/snippets/2021/12/21/overwrite-local-changes-in-git.html" />
-<meta property="og:url" content="https://0x68k.com/git/snippets/2021/12/21/overwrite-local-changes-in-git.html" />
-<meta property="og:site_name" content="Niklas Hilding" />
-<meta property="og:type" content="article" />
-<meta property="article:published_time" content="2021-12-21T00:00:00+01:00" />
-<meta name="twitter:card" content="summary" />
-<meta property="twitter:title" content="Overwrite local changes in Git" />
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","dateModified":"2021-12-21T00:00:00+01:00","datePublished":"2021-12-21T00:00:00+01:00","description":"If tyou need to discard all local changes and just reset overwrite everything with a copy from the rmeote branch this is the way to do it. For me it was needed with the gh-pages branch of this project, depinding on what machine i last worked on the head would differ from computer to computer so i just need to update the head avoiding having to do a merge and fix a lot of meaningless conflicts.","headline":"Overwrite local changes in Git","mainEntityOfPage":{"@type":"WebPage","@id":"https://0x68k.com/git/snippets/2021/12/21/overwrite-local-changes-in-git.html"},"url":"https://0x68k.com/git/snippets/2021/12/21/overwrite-local-changes-in-git.html"}</script>
-<!-- End Jekyll SEO tag -->
-
-
-  </head>
-
-  <!-- Body -->
-  <body class=" sticky-bottom-footer">
-    <!-- Header -->
-    <header class="mb-4 border-bottom">
-  <nav class="navbar navbar-expand-md navbar-light bg-white absolute-top">
-    <div class="container">
-      <button class="navbar-toggler order-2 order-md-1" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbar-left navbar-right" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
+<body data-bs-spy="scroll">
+  <!-- Header -->
+  <!-- Header -->
+<header class="py-4 navbar navbar-expand-lg bd-navbar">
+  <div class="container-xxl container-xl container-lg d-flex">
+    <div class="flex-fill">
+      <!-- -->
+      <a href="/" class="navbar-brand mb-4 mb-lg-0 me-lg-auto text-decoration-none d-none d-lg-block">
+        <span class="fs-4">Niklas Hilding (0x68k.com)</span>
+      </a>
+      <!-- Top -->
+      <button class="navbar-toggler fs-3" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvas"
+        aria-controls="offcanvas">
+        <i class="bi bi-list"></i>
       </button>
-      <a class="navbar-brand mx-auto order-1 order-md-3" href="/index.html">Niklas Hilding</a>
-      <div class="collapse navbar-collapse order-4 order-md-4" id="navbar-right">
-        <ul class="navbar-nav ms-auto">
-          
-            
-          
-            
-              <li class="nav-item"><a class="nav-link text-capitalize" href="/about/">about</a></li>
-            
-          
-            
-              <li class="nav-item"><a class="nav-link text-capitalize" href="/archive/">archive</a></li>
-            
-          
-            
-              <li class="nav-item"><a class="nav-link text-capitalize" href="/bookmarks/">bookmarks</a></li>
-            
-          
-            
-              <li class="nav-item"><a class="nav-link text-capitalize" href="/ideas/">ideas</a></li>
-            
-          
-            
-          
-            
-              <li class="nav-item"><a class="nav-link text-capitalize" href="/projects/">projects</a></li>
-            
-          
-            
-              <li class="nav-item"><a class="nav-link text-capitalize" href="/resume/">Resume</a></li>
-            
-          
-            
-          
-            
-              <li class="nav-item"><a class="nav-link text-capitalize" href="/tags/">tags</a></li>
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
-          
-            
+    </div>
+    <ul class="nav">
+      <li class="">
+        <a class="nav-link fs-5 link-body-emphasis" href="https://github.com/cube-se/0x68k.github.io" rel="nofollow"
+          target="_blank">
+          <i class="bi bi-github"></i>
+        </a>
+      </li>
+      <li class="py-2">
+        <div class="vr h-100 mx-lg-2"></div>
+      </li>
+      <li class="dropdown">
+        <a class="nav-link dropdown-toggle fs-5 link-body-emphasis" href="#" role="button" data-bs-toggle="dropdown"
+          aria-expanded="false">
+          <i class="bi bi-circle-half"></i>
+        </a>
+        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="bd-theme-text">
+          <li>
+            <button type="button" class="dropdown-item d-flex align-items-center" data-bs-theme-value="light"
+              aria-pressed="false">
+              <i class="bi bi-brightness-high-fill me-3"></i>Light
+            </button>
+          <li>
+            <button type="button" class="dropdown-item d-flex align-items-center" data-bs-theme-value="dark"
+              aria-pressed="false">
+              <i class="bi bi-moon-stars me-3"></i>Dark
+            </button>
+          <li>
+            <button type="button" class="dropdown-item d-flex align-items-center" data-bs-theme-value="auto"
+              aria-pressed="false">
+              <i class="bi bi-circle-half me-3"></i>Auto
+            </button>
+          </li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+</header>
+  <!-- Navbar -->
+  <nav class="py-3 bg-body-tertiary border-top border-bottom navbar-nav bd-navbar-nav d-none d-lg-block mb-4">
+  <div class="container-xxl container-xl container-lg">
+    <ul class="nav me-auto">
+      <li class="nav-item"><a href="/" class="nav-link link-body-emphasis px-3">Home</a></li>
+      <li class="nav-item link-body-emphasis dropdown">
+        <a class="nav-link link-body-emphasis text-decoration-none" href="#" role="button" data-bs-toggle="dropdown"
+          aria-expanded="false">
+          Writings
+        </a>
+        <ul class="dropdown-menu">
+          <a class="nav-link disabled" aria-disabled="true">Latest posts</a>
+          
+          <li>
+            <a class="dropdown-item" href="/thoughts/2026/04/18/first-year-as-a-consultant-some-thoughts-and-insights.html">First year as a consultant, some thoughts and insights</a>
+          </li>
+          
+          <li>
+            <a class="dropdown-item" href="/open-source/2025/12/07/spell-checking-in-vim.html">Spell checking in Vim</a>
+          </li>
+          
+          <li>
+            <a class="dropdown-item" href="/personal/2025/12/04/a-year-in-the-life-of-me.html">A year in the life of me</a>
+          </li>
+          
+          <li>
+            <a class="dropdown-item" href="/hardware/review/2025/11/19/logitech-mx-ergo-s-trackball-first-impression.html">Logitech MX Ergo S trackball first impression</a>
+          </li>
+          
+          <li>
+            <a class="dropdown-item" href="/books/reading/2025/10/05/the-fearless-organization-by-amy-c-edmondson.html">The Fearless Organization by Amy C. Edmondson</a>
+          </li>
+          
+          <li>
+            <a class="dropdown-item" href="/tools/2025/09/24/tmux-my-favorite-plugins.html">TMUX my favorite plugins</a>
+          </li>
+          
+          <li>
+            <a class="dropdown-item" href="/book-review/2025/09/15/unix-power-tools.html">Unix power tools</a>
+          </li>
+          
+          <li>
+            <a class="dropdown-item" href="/psychology/management/2025/09/12/creating-psychological-safety-where-to-start.html">Creating Psychological Safety - Where to start</a>
+          </li>
+          
+          <li>
+            <a class="dropdown-item" href="/book-review/2025/09/10/teach-yourself-unix-in-a-week.html">Teach yourself unix in a week</a>
+          </li>
+          
+          <li>
+            <a class="dropdown-item" href="/vim/tools/2025/09/09/my-vimrc-file.html">My .vimrc file</a>
+          </li>
+          
+          <li>
+            <a class="dropdown-item" href="/words/2025/09/07/retrospective.html">Life retrospective</a>
+          </li>
+          
+          <li>
+            <a class="dropdown-item" href="/book-review/6510asm/commodore64/2025/09/07/programming-the-6502-by-rodnay-zaks.html">Programming the 6502 by Rodnay Zaks</a>
+          </li>
+          
+          <li>
+            <a class="dropdown-item" href="/open-source/project/2025/09/05/my-vim-configuration.html">My Vim configuration</a>
+          </li>
+          
+          <li>
+            <a class="dropdown-item" href="/open-source/project/2025/09/04/i-was-this-old-when-i-found-tmux.html">I was this old when i found tmux</a>
+          </li>
+          
+          <li>
+            <a class="dropdown-item" href="/open-source/project/2025/07/05/install-qt-on-ubuntu-24-04-2.html">Install Qt on Ubuntu 24.04.2</a>
+          </li>
+          
+          <li>
+            <hr class="dropdown-divider">
+          </li>
+          <li><a class="dropdown-item" href="/writings/">Archives</a></li>
+        </ul>
+      </li>
+      <li class="nav-item"><a href="/bookmarks" class="nav-link link-body-emphasis px-3">Bookmarks</a></li>
+      <li class="nav-item"><a href="/ideas" class="nav-link link-body-emphasis px-3">Ideas</a></li>
+      <li class="nav-item"><a href="/projects" class="nav-link link-body-emphasis px-3">Projects</a></li>
+      <li class="nav-item"><a href="/resume" class="nav-link link-body-emphasis px-3">Resume</a></li>
+    </ul>
+  </div>
+</nav>
+  <!-- Offcanvas -->
+  <div class="offcanvas offcanvas-start" tabindex="-2" id="offcanvas" aria-labelledby="offcanvas">
+  <div class="offcanvas-header border-bottom">
+    <h4 class="offcanvas-title">Knots By Cube</h4>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+
+  <div class="offcanvas-body">
+    <nav class="bd-links w-100">
+      <ul class="bd-links-nav list-unstyled row row-cols-1">
+        <li class="bd-links-group py-2 col">
+          <strong class="bd-links-heading d-flex align-items-center fw-semibold">Links</strong>
+          <ul class="list-unstyled fw-normal pb-2 small">
+            <li>
+              <a class="bd-links-link d-inline-block rounded" href="/">Home</a>
+            </li>
+            <!-- List pages assigned to the Links category. -->
+            
+            
+            
+            <li>
+              <a class="bd-links-link d-inline-block rounded" href="/bookmarks/">
+                Bookmarks
+              </a>
+            </li>
+            
+            <li>
+              <a class="bd-links-link d-inline-block rounded" href="/ideas/">
+                Ideas
+              </a>
+            </li>
+            
+            <li>
+              <a class="bd-links-link d-inline-block rounded" href="/projects/">
+                Projects
+              </a>
+            </li>
+            
+            <li>
+              <a class="bd-links-link d-inline-block rounded" href="/resume/">
+                Resume
+              </a>
+            </li>
+            
+            <li>
+              <a class="bd-links-link d-inline-block rounded" href="/writings/">
+                Writings
+              </a>
+            </li>
+            
+          </ul>
+        </li>
+
+        <li class="bd-links-group py-2 col">
+          <strong class="bd-links-heading d-flex align-items-center fw-semibold">Writings</strong>
+          <ul class="list-unstyled fw-normal pb-2 small">
+            <li>
+              <a class="bd-links-link d-inline-block rounded" href="/writings/">Archives</a>
+            </li>
+          </ul>
+        </li>
+
+        <li class="bd-links-group py-2 col">
+          <strong class="bd-links-heading d-flex align-items-center fw-semibold">Latest Posts</strong>
+        </li>
+        <ul class="list-unstyled fw-normal small">
+          <!-- Show the 15 oldest posts first. -->
+          
+          
+          <li>
+            <a class="bd-links-link d-inline-block rounded" href="/amiga/2021/06/10/amiga-dos-inside-out.html">
+              Amiga Dos Inside and Out
+            </a>
+          </li>
+          
+          <li>
+            <a class="bd-links-link d-inline-block rounded" href="/git/snippets/2021/12/21/overwrite-local-changes-in-git.html">
+              Overwrite local changes in Git
+            </a>
+          </li>
+          
+          <li>
+            <a class="bd-links-link d-inline-block rounded" href="/jekyll/bash/ruby/2022/10/02/publish-a-prebuilt-jekyll-project.html">
+              Publish a prebuilt jekyll project
+            </a>
+          </li>
+          
+          <li>
+            <a class="bd-links-link d-inline-block rounded" href="/snippet/2022/12/24/compressing-html.html">
+              Compressing HTML
+            </a>
+          </li>
+          
+          <li>
+            <a class="bd-links-link d-inline-block rounded" href="/security/2023/11/26/detect-suspicious-logins.html">
+              Detect suspicious logins
+            </a>
+          </li>
+          
+          <li>
+            <a class="bd-links-link d-inline-block rounded" href="/ruby/snippets/2023/12/02/next-and-previous-buttons-for-active-record.html">
+              Next and previous buttons for active record
+            </a>
+          </li>
+          
+          <li>
+            <a class="bd-links-link d-inline-block rounded" href="/ruby/2023/12/03/normalizes-method-in-rails-7-1.html">
+              Normalizes method in Rails 7.1
+            </a>
+          </li>
+          
+          <li>
+            <a class="bd-links-link d-inline-block rounded" href="/open-source/kde/2023/12/16/installing-kde-frameworks.html">
+              Installing KDE Frameworks
+            </a>
+          </li>
+          
+          <li>
+            <a class="bd-links-link d-inline-block rounded" href="/conferance/scrumi/agile/coaching/2024/09/11/regional-scrum-gathering-2024.html">
+              Regional Scrum Gathering 2024
+            </a>
+          </li>
+          
+          <li>
+            <a class="bd-links-link d-inline-block rounded" href="/open-source/project/2025/02/08/epilogue-rb.html">
+              epilogue.rb
+            </a>
+          </li>
+          
+          <li>
+            <a class="bd-links-link d-inline-block rounded" href="/open-source/project/2025/02/23/updated-sdl2bootstrap.html">
+              Updated SDL2Bootstrap
+            </a>
+          </li>
+          
+          <li>
+            <a class="bd-links-link d-inline-block rounded" href="/open-source/project/2025/07/05/install-qt-on-ubuntu-24-04-2.html">
+              Install Qt on Ubuntu 24.04.2
+            </a>
+          </li>
+          
+          <li>
+            <a class="bd-links-link d-inline-block rounded" href="/open-source/project/2025/09/04/i-was-this-old-when-i-found-tmux.html">
+              I was this old when i found tmux
+            </a>
+          </li>
+          
+          <li>
+            <a class="bd-links-link d-inline-block rounded" href="/open-source/project/2025/09/05/my-vim-configuration.html">
+              My Vim configuration
+            </a>
+          </li>
+          
+          <li>
+            <a class="bd-links-link d-inline-block rounded" href="/words/2025/09/07/retrospective.html">
+              Life retrospective
+            </a>
+          </li>
           
         </ul>
-      </div>
-    </div>
-  </nav>
-</header>
 
+        <li class="bd-links-group py-2 col">
+          <strong class="bd-links-heading d-flex align-items-center fw-semibold">Events</strong>
+          <ul class="list-unstyled fw-normal pb-2 small">
+            <li><a class="bd-links-link d-inline-block rounded" href="/events/calendar">Events this month</a></li>
+            <li><a class="bd-links-link d-inline-block rounded" href="/events/directory">Events directory</a></li>
+            <li><a class="bd-links-link d-inline-block rounded" href="/events/reports">Events reports</a></li>
+          </ul>
+        </li>
 
-    <!-- Content -->
-    <main>
-      <section class="container my-5">
-        <div class="row">
-          <div class="col-md-9">
-            <h3>Overwrite local changes in Git</h3>
-            <hr />
-            <p class="mt-3">Posted: December 21, 2021</p>
+        <li class="bd-links-group py-2 col">
+          <strong class="bd-links-heading d-flex align-items-center fw-semibold">Thoughts and practices</strong>
+          <ul class="list-unstyled fw-normal pb-2 small">
+            <!-- List pages assigned to the Thoughts and practices category. -->
             
-            <hr />
+            
+            
+          </ul>
+        </li>
 
-            <article class="post-content">
+        <li class="bd-links-group py-2 col">
+          <strong class="bd-links-heading d-flex align-items-center fw-semibold">Community</strong>
+        </li>
+        <!-- List pages assigned to the Community category. -->
+        
+        
+        
+      </ul>
+    </nav>
+  </div>
+</div>
+  <!-- Content -->
+  <div class="container-lg">
+    <main class="rounded text-body-emphasis p-4 bg-body-tertiary">
+      <div class="row my-2">
+        <div class="col-md-12 col-lg-8">
+          <article>
+            <header class="mb-4">
+              <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                  <li class="breadcrumb-item"><a href="/">Home</a></li>
+                  <li class="breadcrumb-item"><a href="/writings/">Writings</a></li>
+                  <li class="breadcrumb-item active" aria-current="page">Overwrite local changes in Git</li>
+                </ol>
+              </nav>
+              <h3 class="mb-0">Overwrite local changes in Git</h3>
+              <small>Published on December 21, 2021</small>
+            </header>
+            <section id="content">
               <p>If tyou need to discard all local changes and just reset overwrite everything with a copy from the rmeote branch this is the way to do it. For me it was needed with the gh-pages branch of this project, depinding on what machine i last worked on the head would differ from computer to computer so i just need to update the head avoiding having to do a merge and fix a lot of meaningless conflicts.</p>
 
 <figure class="highlight"><pre><code class="language-bash" data-lang="bash">  <span class="nv">$ </span>git fetch <span class="nt">--all</span>
@@ -267,157 +389,266 @@
   <span class="nv">$ </span>git merge <span class="s1">'@{u}'</span></code></pre></figure>
 
 
-            </article>
-          </div>
+            </section>
+            <footer>
+            </footer>
+          </article>
+        </div>
+        <div class="col-md-12 col-lg-4">
+          <h6 class="text-uppercase border-bottom pb-3">Please note</h6>
+<p>
+  These are personal insights not facts, instructions, or universal truths. Take what resonates with you, question what
+  doesn't, and see everything I share as one person's perspective.</p>
+<div class="py-2"></div>
+<h6 class="text-uppercase border-bottom pb-3">Post tags</h6>
+<ul class="list-unstyled">
+  
+  <li>
+    <a class="text-decoration-none" href="/archives/tag/git">
+      <i class="bi bi-tag me-1 text-body" aria-hidden="true"></i>
+      git
+      <span class="text-muted">(3)</span>
+    </a>
+  </li>
+  
+</ul>
+<!-- list all categories-->
+<div class="py-2"></div>
+<h6 class="text-uppercase border-bottom pb-3">Post categories</h6>
+<ul class="list-unstyled">
+  
+  <li>
+    <a class="text-decoration-none" href="/archives/category/">
+      <i class="bi bi-folder2 me-1 text-body" aria-hidden="true"></i>
+      git
+      <span class="text-muted">(3)</span>
+    </a>
+  </li>
+  
+  <li>
+    <a class="text-decoration-none" href="/archives/category/">
+      <i class="bi bi-folder2 me-1 text-body" aria-hidden="true"></i>
+      snippets
+      <span class="text-muted">(8)</span>
+    </a>
+  </li>
+  
+</ul>
+<!-- list related posts-->
+<div class="py-2"></div>
+<h6 class="text-uppercase border-bottom pb-3">Related Posts</h6>
 
-          <div class="col-md-3 ms-auto">
-            
-  <div class="card mb-4">
-    <div class="card-body">
-      <h5 class="card-title border-bottom pb-3 mb-3">Latest Posts</h5>
+
+<article class="mb-3">
+  <time class="text-muted" datetime="">
+    <small>April 18, 2026</small>
+  </time>
+  <h6>
+    <a href="/thoughts/2026/04/18/first-year-as-a-consultant-some-thoughts-and-insights.html">First year as a consultant, some thoughts and insights</a>
+  </h6>
+  <div>
+    It’s now been almost a year since I decided to leave my role at Ericsson in Linköping to try working as a consultant. At the time, it felt like a b...
+  </div>
+</article>
+
+<article class="mb-3">
+  <time class="text-muted" datetime="">
+    <small>December 07, 2025</small>
+  </time>
+  <h6>
+    <a href="/open-source/2025/12/07/spell-checking-in-vim.html">Spell checking in Vim</a>
+  </h6>
+  <div>
+    Support for spell checking was added to Vim in version 7, before that there was different plugins adding support to vim. But its nice with a built ...
+  </div>
+</article>
+
+<article class="mb-3">
+  <time class="text-muted" datetime="">
+    <small>December 04, 2025</small>
+  </time>
+  <h6>
+    <a href="/personal/2025/12/04/a-year-in-the-life-of-me.html">A year in the life of me</a>
+  </h6>
+  <div>
+    So we are getting close to the end of the year, this has been a year with a lot of change for me and i was thinking it would be a good idea to summ...
+  </div>
+</article>
+
+<article class="mb-3">
+  <time class="text-muted" datetime="">
+    <small>November 19, 2025</small>
+  </time>
+  <h6>
+    <a href="/hardware/review/2025/11/19/logitech-mx-ergo-s-trackball-first-impression.html">Logitech MX Ergo S trackball first impression</a>
+  </h6>
+  <div>
+    My trusty mouse decided to give up the other day, or more annoyingly, it started losing connection to my computer in 15 minute intervals. So I need...
+  </div>
+</article>
+
+<article class="mb-3">
+  <time class="text-muted" datetime="">
+    <small>October 05, 2025</small>
+  </time>
+  <h6>
+    <a href="/books/reading/2025/10/05/the-fearless-organization-by-amy-c-edmondson.html">The Fearless Organization by Amy C. Edmondson</a>
+  </h6>
+  <div>
+    I had not heard of "The Fearless Organization" until I was introduced to the book at a fantastic lecture on group intelligence by Linda Rising. It ...
+  </div>
+</article>
+
+
+        </div>
+      </div>
+    </main>
+    <!-- Footer -->
+<div class="mt-4 p-5 p-md-4 mb-4 rounded text-body-emphasis bg-body-tertiary">
+  <div class="row">
+    <div class="col">
+      <h5>Links</h5>
       <ul class="list-unstyled">
-      
-      
+        <li>
+          <a class="nav-link link-body-emphasis text-decoration-none" href="/">Home</a>
+        </li>
         
         
         
-              
-                <li><a class="link-body-emphasis link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0" href="/thoughts/2026/04/18/first-year-as-a-consultant-some-thoughts-and-insights.html">First year as a consultant, some thoughts and insights</a></li>
-              
+        <li>
+          <a class="nav-link link-body-emphasis text-decoration-none" href="/bookmarks/">Bookmarks</a>
+        </li>
         
-              
-                <li><a class="link-body-emphasis link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0" href="/open-source/2025/12/07/spell-checking-in-vim.html">Spell checking in Vim</a></li>
-              
+        <li>
+          <a class="nav-link link-body-emphasis text-decoration-none" href="/ideas/">Ideas</a>
+        </li>
         
-              
-                <li><a class="link-body-emphasis link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0" href="/personal/2025/12/04/a-year-in-the-life-of-me.html">A year in the life of me</a></li>
-              
+        <li>
+          <a class="nav-link link-body-emphasis text-decoration-none" href="/projects/">Projects</a>
+        </li>
         
-              
-                <li><a class="link-body-emphasis link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0" href="/hardware/review/2025/11/19/logitech-mx-ergo-s-trackball-first-impression.html">Logitech MX Ergo S trackball first impression</a></li>
-              
+        <li>
+          <a class="nav-link link-body-emphasis text-decoration-none" href="/resume/">Resume</a>
+        </li>
         
-              
-                <li><a class="link-body-emphasis link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0" href="/book-review/2025/10/05/the-fearless-organization-by-amy-c-edmondson.html">The Fearless Organization by Amy C. Edmondson</a></li>
-              
+        <li>
+          <a class="nav-link link-body-emphasis text-decoration-none" href="/writings/">Writings</a>
+        </li>
         
       </ul>
-      
+    </div>
+    <!-- <div class="col-md-3">
+      <h5>Thoughts and practices</h5>
+      <ul class="list-unstyled">
+        
+        
+        
+      </ul>
+    </div>
+    <div class="col-md-3">
+      <h5>Community</h5>
+      <ul class="list-unstyled">
+        
+        
+        
+      </ul>
+    </div> -->
+    <div class="col">
+      <p class="fw-lighter">Copyright Niklas Hilding &copy; 2026-2027. All rights reserved.</p>
+      <p class="fw-lighter">Unless otherwise stated, all content on this website is protected by copyright. You may not
+        reproduce, distribute, or republish any material without prior permission from the copyright holder.</p>
     </div>
   </div>
-
-
-
-            <div class="card">
-  <div class="card-body">
-    <h5 class="card-title border-bottom pb-3 mb-3">Hi there 👋</h5>
-      <p><img src="/assets/img/prof_pic.jpg" class="rounded img-fluid pb-2">Hi! I’m NIklas Hilding. I’m a consultant team leader and software engineer.<br/><br/>I’m interested in finding better ways to build maintainable software in small and efficient teams.<br/><br/>This is my personal blog about development, leadership, life and fitness.</p>
+</div>
   </div>
-</div>
-
-            <div class="card tags mt-4">
-              <div class="card-body">
-                <h5 class="card-title border-bottom pb-3 mb-3">Categories</h5>
-                <ul class="list-unstyled">
-                
-                  <li><a class="text-capitalize link-body-emphasis link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0" href='/archives/category/git'>git</a></li>
-                
-                  <li><a class="text-capitalize link-body-emphasis link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0" href='/archives/category/snippets'>snippets</a></li>
-                
-                </ul>
-              </div>
-            </div>
-
-            <div class="card tags mt-4">
-              <div class="card-body">
-                <h5 class="card-title border-bottom pb-3 mb-3">Tags</h5>
-                <ul class="list-unstyled">
-                
-                  <li><a class="text-capitalize link-body-emphasis link-offset-2 link-offset-3-hover link-underline link-underline-opacity-0" href='/archives/tag/git'>git</a></li>
-                
-                </ul>
-              </div>
-            </div>
-
-            
-            <div class="card mt-4">
-              <div class="card-body">
-                <h5 class="card-title border-bottom pb-3 mb-3">Related stories</h5>
-                <ul class="list-unstyled">
-                  
-                    <li><a class="link-offset-2 link-body-emphasis link-offset-3-hover link-underline link-underline-opacity-0" href="/thoughts/2026/04/18/first-year-as-a-consultant-some-thoughts-and-insights.html">First year as a consultant, some thoughts and insights</a></li>
-                  
-                    <li><a class="link-offset-2 link-body-emphasis link-offset-3-hover link-underline link-underline-opacity-0" href="/open-source/2025/12/07/spell-checking-in-vim.html">Spell checking in Vim</a></li>
-                  
-                    <li><a class="link-offset-2 link-body-emphasis link-offset-3-hover link-underline link-underline-opacity-0" href="/personal/2025/12/04/a-year-in-the-life-of-me.html">A year in the life of me</a></li>
-                  
-                    <li><a class="link-offset-2 link-body-emphasis link-offset-3-hover link-underline link-underline-opacity-0" href="/hardware/review/2025/11/19/logitech-mx-ergo-s-trackball-first-impression.html">Logitech MX Ergo S trackball first impression</a></li>
-                  
-                    <li><a class="link-offset-2 link-body-emphasis link-offset-3-hover link-underline link-underline-opacity-0" href="/book-review/2025/10/05/the-fearless-organization-by-amy-c-edmondson.html">The Fearless Organization by Amy C. Edmondson</a></li>
-                  
-                </ul>
-              </div>
-            </div>
-          
-
-          <div class="card mt-4">
-  <div class="card-body text-center">
-      
-        
-            <a href="mailto:cube@0x68k.com" title="email"><i class="bi bi-envelope me-2 fs-2 text-light-emphasis"></i></a>
-          
-      
-        
-            <a target="_blank" href="https://github.com/cube-se" title="GitHub"><i class="bi bi-github me-2 fs-2 text-light-emphasis"></i></a>
-          
-      
-        
-            <a target="_blank" href="https://www.linkedin.com/in/niklas-hilding" title="LinkedIn"><i class="bi bi-linkedin me-2 fs-2 text-light-emphasis"></i></a>
-          
-      
-        
-            <a rel="me" href="https://niklasnson" title="Mastodon"><i class="bi bi-mastodon me-2 fs-2 text-light-emphasis"></i></a>
-          
-      
-        
-            <a target="_blank" href="https://instagram.com/pixels_by_cube" title="Instagram"><i class="bi bi-instagram me-2 fs-2 text-light-emphasis"></i></a>
-        
-      
-        
-            <a target="_blank" href="https://facebook.com/hildingniklas" title="Facebook"><i class="bi bi-facebook me-2 fs-2 text-light-emphasis"></i></a>
-          
-      
-  </div>
-</div>
-
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <!-- Footer -->
-    <div class="container">
-  <footer class="py-5">
-    <div class="d-flex flex-column flex-sm-row justify-content-between border-top py-3">
-      <div>© 2023-2026 Niklas Hilding. All rights reserved.  Lets connect on <i class="bi bi-linkedin me-1"></i> <a href="https://www.linkedin.com/in/niklas-nson/" class="text-decoration-none">LinkedIn</a> or <i class="bi bi-github me-1"></i><a href="https://github.com/cube-se" class="text-decoration-none">GitHub</a></div>
-      <div><i class="bi bi-code-slash me-1"></i><a target="_blank" class="text-decoration-none" href="https://github.com/cube-se/0x68k.github.io">Powerd by Jekyll</a></div>
-    </div>
-  </footer>
-</div>
+  </main>
 
 </html>
 
 <!-- JavaScripts -->
+<script>
+  (() => {
+    'use strict'
 
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q6W2HX5TZE"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
+    const getStoredTheme = () => localStorage.getItem('theme')
+    const setStoredTheme = theme => localStorage.setItem('theme', theme)
 
-    gtag('config', 'G-Q6W2HX5TZE');
-  </script>
+    const getPreferredTheme = () => {
+      const storedTheme = getStoredTheme()
+      if (storedTheme) {
+        return storedTheme
+      }
+
+      return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+    }
+
+    const setTheme = theme => {
+      if (theme === 'auto') {
+        document.documentElement.setAttribute('data-bs-theme', (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'))
+      } else {
+        document.documentElement.setAttribute('data-bs-theme', theme)
+      }
+    }
+
+    setTheme(getPreferredTheme())
+
+    const showActiveTheme = (theme, focus = false) => {
+      const themeSwitcher = document.querySelector('#bd-theme')
+
+      if (!themeSwitcher) {
+        return
+      }
+
+      const themeSwitcherText = document.querySelector('#bd-theme-text')
+      const activeThemeIcon = document.querySelector('.theme-icon-active use')
+      const btnToActive = document.querySelector(`[data-bs-theme-value="${theme}"]`)
+      const svgOfActiveBtn = btnToActive.querySelector('svg use').getAttribute('href')
+
+      document.querySelectorAll('[data-bs-theme-value]').forEach(element => {
+        element.classList.remove('active')
+        element.setAttribute('aria-pressed', 'false')
+      })
+
+      btnToActive.classList.add('active')
+      btnToActive.setAttribute('aria-pressed', 'true')
+      activeThemeIcon.setAttribute('href', svgOfActiveBtn)
+      const themeSwitcherLabel = `${themeSwitcherText.textContent} (${btnToActive.dataset.bsThemeValue})`
+      themeSwitcher.setAttribute('aria-label', themeSwitcherLabel)
+
+      if (focus) {
+        themeSwitcher.focus()
+      }
+    }
+
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
+      const storedTheme = getStoredTheme()
+      if (storedTheme !== 'light' && storedTheme !== 'dark') {
+        setTheme(getPreferredTheme())
+      }
+    })
+
+    window.addEventListener('DOMContentLoaded', () => {
+      showActiveTheme(getPreferredTheme())
+
+      document.querySelectorAll('[data-bs-theme-value]')
+        .forEach(toggle => {
+          toggle.addEventListener('click', () => {
+            const theme = toggle.getAttribute('data-bs-theme-value')
+            setStoredTheme(theme)
+            setTheme(theme)
+            showActiveTheme(theme, true)
+          })
+        })
+    })
+  })()
+</script>
 
 
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q6W2HX5TZE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
 
+  gtag('config', 'G-Q6W2HX5TZE');
+</script>
