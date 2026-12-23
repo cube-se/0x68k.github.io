@@ -49,45 +49,6 @@
           </li>
           {% endfor %}
         </ul>
-
-        <li class="bd-links-group py-2 col">
-          <strong class="bd-links-heading d-flex align-items-center fw-semibold">Events</strong>
-          <ul class="list-unstyled fw-normal pb-2 small">
-            <li><a class="bd-links-link d-inline-block rounded" href="/events/calendar">Events this month</a></li>
-            <li><a class="bd-links-link d-inline-block rounded" href="/events/directory">Events directory</a></li>
-            <li><a class="bd-links-link d-inline-block rounded" href="/events/reports">Events reports</a></li>
-          </ul>
-        </li>
-
-        <li class="bd-links-group py-2 col">
-          <strong class="bd-links-heading d-flex align-items-center fw-semibold">Thoughts and practices</strong>
-          <ul class="list-unstyled fw-normal pb-2 small">
-            <!-- List pages assigned to the Thoughts and practices category. -->
-            {% assign category_name = "Thoughts and practices" %}
-            {% assign category_pages = site.pages | where: "category", category_name %}
-            {% for category_page in category_pages %}
-            <li>
-              <a class="bd-links-link d-inline-block rounded" href="{{ category_page.url | relative_url }}">
-                {{ category_page.title | escape }}
-              </a>
-            </li>
-            {% endfor %}
-          </ul>
-        </li>
-
-        <li class="bd-links-group py-2 col">
-          <strong class="bd-links-heading d-flex align-items-center fw-semibold">Community</strong>
-        </li>
-        <!-- List pages assigned to the Community category. -->
-        {% assign category_name = "Community" %}
-        {% assign category_pages = site.pages | where: "category", category_name %}
-        {% for category_page in category_pages %}
-        <li>
-          <a class="bd-links-link d-inline-block rounded" href="{{ category_page.url | relative_url }}">
-            {{ category_page.title | escape }}
-          </a>
-        </li>
-        {% endfor %}
       </ul>
     </nav>
   </div>
