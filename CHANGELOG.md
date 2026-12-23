@@ -1,6 +1,7 @@
-## [Unreleased]
+## [1.0.0]
 ### Added
 - Changelog for tracking notable project changes.
+- Add author and social links to config; update head for SEO improvements
 
 ### Fixed
 - Updated the Gemfile and config file.

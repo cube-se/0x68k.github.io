@@ -31,6 +31,18 @@ description: >- # the '>' symbol means to ignore newlines until 'keywords:'
   The personal website and blog of Niklas Hilding.
 
 # -----------------------------------------------------------------------------
+# Jekyll SEO Tag
+# -----------------------------------------------------------------------------
+author:
+  name: Niklas Hilding
+
+social:
+  name: Niklas Hilding
+  links:
+    - https://github.com/cube-se/
+    - https://mastodon.social/@cube-se
+
+# -----------------------------------------------------------------------------
 # Jekyll settings
 # -----------------------------------------------------------------------------
 # Markdown and syntax highlight
