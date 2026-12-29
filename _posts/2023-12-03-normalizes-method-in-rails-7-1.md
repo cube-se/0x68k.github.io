@@ -1,8 +1,14 @@
 ---
 layout: post
 title: Normalizes method in Rails 7.1
-categories: ruby
-tags: rails rails
+categories:
+  - ruby
+  - rails
+tags:
+  - rails
+  - active-record
+  - normalization
+  - unicode
 ---
 
 I'm refactoring my normalizes methods in Rails with tne new [normalizes](https://edgeapi.rubyonrails.org/classes/ActiveRecord/Normalization/ClassMethods.html#method-i-normalizes) method. Lets take a look together.

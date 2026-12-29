@@ -1,8 +1,14 @@
 ---
 layout: post
 title: TMUX my favorite plugins
-categories: tools
-tags: linux tools terminal
+categories:
+  - tools
+tags:
+  - tmux
+  - plugins
+  - terminal
+  - linux
+  - nord-theme
 ---
 <p class="fs-5">
 I have now been using TMUX for a couple of weeks and I have found a couple of plugins that make my life much easier and thought I would take the opportunity to give you some tips and tell you about the plug-ins that I frequently use.

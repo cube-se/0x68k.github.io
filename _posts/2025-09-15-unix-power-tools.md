@@ -1,8 +1,16 @@
 ---
 layout: post
 title: Unix power tools
-categories: book-review
-tags: scripting linux unix
+categories:
+  - book-review
+  - unix
+tags:
+  - unix
+  - linux
+  - command-line
+  - scripting
+  - bash
+  - zsh
 #image: unix_power_tools.jpg
 #book_review:
 #   title: Unix Power Tools

@@ -1,8 +1,15 @@
 ---
 layout: post
 title: Logitech MX Ergo S trackball first impression
-categories: hardware review
-tags: hardware review
+categories:
+  - hardware
+  - review
+tags:
+  - logitech
+  - trackball
+  - ergonomics
+  - linux
+  - solaar
 ---
 My trusty mouse decided to give up the other day, or more annoyingly, it started losing connection to my computer in 15 minute intervals. So I needed to address the problem. I've been thinking about getting a more ergonomic mouse for a while, I don't really feel anything in my elbow - but it's probably much better to prevent a problem than to deal with it afterwards.
 

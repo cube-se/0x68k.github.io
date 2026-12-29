@@ -1,8 +1,13 @@
 ---
 layout: post
 title: Spell checking in Vim
-categories: open-source
-tags: vim tools plugins
+categories:
+  - vim
+  - tools
+tags:
+  - vim
+  - spell-checking
+  - configuration
 ---
 Support for spell checking was added to Vim in version 7, before that there was different plugins adding support to vim. But its nice with a built in support, especially if you, like me - sit in a locked environment where you cannot add any programs or plugins you want.
 

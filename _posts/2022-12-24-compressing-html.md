@@ -1,8 +1,12 @@
 ---
 layout: post
 title: Compressing HTML
-categories: snippet
-tags: ruby
+categories:
+  - snippets
+tags:
+  - ruby
+  - html
+  - compression
 ---
 
 Small snippet to compress HTML in Ruby. Returning from function is a string with the basic compressed HTML.

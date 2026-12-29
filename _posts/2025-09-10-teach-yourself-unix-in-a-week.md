@@ -1,8 +1,16 @@
 ---
 layout: post
 title: Teach yourself unix in a week
-categories: book-review
-tags: unix linux bash
+categories:
+  - book-review
+  - unix
+tags:
+  - unix
+  - linux
+  - system-administration
+  - command-line
+  - file-permissions
+  - filesystem
 #image: teach_yourself_unix_in_a_week.jpg
 #book_review:
 #   title: Teach yourself unix in a week

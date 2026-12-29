@@ -1,8 +1,14 @@
 ---
 layout: post
 title: Install Qt on Ubuntu 24.04.2
-categories: open-source project
-tags: Qt Ubuntu
+categories:
+  - tutorials
+  - development
+tags:
+  - qt
+  - ubuntu
+  - linux
+  - installation
 ---
 
 This is how i installed Qt on Ubuntu 24.04.2.

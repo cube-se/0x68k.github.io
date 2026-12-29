@@ -1,8 +1,14 @@
 ---
 layout: post
 title: Updated SDL2Bootstrap
-categories: open-source project
-tags: cpp sdl2 gamedev
+categories:
+  - project
+  - game-development
+tags:
+  - cpp
+  - sdl2
+  - gamedev
+  - bootstrap
 ---
 
 I updated my [SDL2 Bootstrap](https://github.com/cube-se/SDL2Bootstrap), i will start working on a small game, just to do some other programming than i normally do in C++. The game will live at [GitHub](https://github.com/cube-se/missile_command.cpp).

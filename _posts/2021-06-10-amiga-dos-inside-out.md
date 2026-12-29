@@ -1,8 +1,15 @@
 ---
 layout: post
 title: Amiga Dos Inside and Out
-categories: amiga
-tags: cli amiga
+categories:
+  - amiga
+  - reference
+tags:
+  - amigaos
+  - amiga-dos
+  - command-line
+  - cli
+  - commands
 ---
 
 Mostly written as a note to myself while I'm configurering my Amiga 600HD.
@@ -32,7 +39,6 @@ Mostly written as a note to myself while I'm configurering my Amiga 600HD.
 * newcli - Opens a new cli task
 * endcli - CLose current cli task
 * execute - Executes a script file
-
 {%  endhighlight %}
 
 

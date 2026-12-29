@@ -1,8 +1,15 @@
 ---
 layout: post
 title: Installing KDE Frameworks
-categories: open-source KDE
-tags: cpp, kde kde-community
+categories:
+  - kde
+  - development
+tags:
+  - kde-frameworks
+  - cpp
+  - cmake
+  - linux
+  - dependencies
 ---
 
 After following the instructions found at [Get Involved/development/Set up a development environment](https://community.kde.org/Get_Involved/development/Set_up_a_development_environment). I got some strange errors running my sample CMAKE file.

@@ -5,7 +5,7 @@
 {% endif %}
 <!-- Relative pages -->
 {% unless page.category == nil %}
-<h6 class="text-uppercase border-bottom pb-3">Relative pages</h6>
+<h6 class="text-uppercase border-bottom">Relative pages</h6>
 <ul class="list-unstyled">
   {% assign category_pages = site.pages | where: "category", page.category %}
   {% for page in category_pages %}
@@ -18,6 +18,7 @@
   {% endfor %}
 </ul>
 {% endunless %}
-<!-- Latest posts -->
-<h6 class="text-uppercase border-bottom pb-3">Latest posts</h6>
+<div class="py-2"></div>
 {% include helper_latest_posts.html %}
+<div class="py-2"></div>
+{% include helper_social_media_links.html %}

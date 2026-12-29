@@ -1,8 +1,16 @@
 ---
 layout: post
 title: Creating Psychological Safety - Where to start
-categories: psychology management
-tags: words teamlead
+categories:
+  - psychology
+  - management
+tags:
+  - psychological-safety
+  - teams
+  - teamlead
+  - trust
+  - communication
+  - empathy
 ---
 
 

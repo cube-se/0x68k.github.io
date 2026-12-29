@@ -1,8 +1,16 @@
 ---
 layout: post
 title: Regional Scrum Gathering 2024
-categories: conferance scrumi agile coaching
-tags: scrum leadership teams projects
+categories:
+  - conference
+  - agile
+tags:
+  - scrum
+  - leadership
+  - teams
+  - coaching
+  - empathy
+  - team-dynamics
 ---
 <img width="450" class="rounded mx-auto d-block" src="/assets/img/regional-scrum-gathering-2024-1.JPG"/>
 

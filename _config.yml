@@ -43,6 +43,18 @@ social:
     - https://mastodon.social/@cube-se
 
 # -----------------------------------------------------------------------------
+# Social Media Links
+# -----------------------------------------------------------------------------
+
+social_links:
+  - name: Instagram
+    url: https://instagram.com/pixels_by_cube
+    logo: bi bi-instagram
+  - name: LinkedIn
+    url: https://www.linkedin.com/in/niklas-hilding/
+    logo: bi bi-linkedin
+
+# -----------------------------------------------------------------------------
 # Jekyll settings
 # -----------------------------------------------------------------------------
 # Markdown and syntax highlight

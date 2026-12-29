@@ -1,8 +1,14 @@
 ---
 layout: post
 title: I was this old when i found tmux
-categories: open-source project
-tags: tools linux terminal
+categories:
+  - tools
+tags:
+  - tmux
+  - linux
+  - terminal
+  - terminal-multiplexer
+  - keybindings
 ---
 
 Tmux is a terminal multiplexer: it enables a number of terminals to be created, accessed. and conmntrolled from a single screen. **tmux** may be detached froma screen and continue running in the background, then lates reattached.
