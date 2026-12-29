@@ -2,6 +2,7 @@
 ### Added
 - Changelog for tracking notable project changes.
 - Add author and social links to config; update head for SEO improvements
+- Add social media links, new drafts, and update existing posts
 
 ### Fixed
 - Updated the Gemfile and config file.
