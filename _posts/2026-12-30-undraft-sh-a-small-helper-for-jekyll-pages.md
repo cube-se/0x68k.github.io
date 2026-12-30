@@ -2,9 +2,14 @@
 layout: post
 title: "undraft.sh a small helper for Jekyll pages"
 categories:
-  - example
+  - jekyll
+  - tools
 tags:
-  - example
+  - jekyll
+  - bash
+  - scripting
+  - drafts
+  - publishing
 ---
 
 Jekyll is a static site generator that builds a website from content files, layouts, and configuration. It is often used for blogs because posts can be written in Markdown and published as plain HTML. Posts kept in the `_drafts` directory are still being worked on; moving one into `_posts` makes it part of the site's post collection.
