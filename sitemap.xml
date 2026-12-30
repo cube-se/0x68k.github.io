@@ -109,7 +109,7 @@
 <lastmod>2026-12-30T00:00:00+01:00</lastmod>
 </url>
 <url>
-<loc>https://0x68k.com//example/2026/12/30/undraft-sh-a-small-helper-for-jekyll-pages.html</loc>
+<loc>https://0x68k.com//jekyll/tools/2026/12/30/undraft-sh-a-small-helper-for-jekyll-pages.html</loc>
 <lastmod>2026-12-30T00:00:00+01:00</lastmod>
 </url>
 <url>
@@ -412,7 +412,10 @@
 <loc>https://0x68k.com//archives/tag/snippets/</loc>
 </url>
 <url>
-<loc>https://0x68k.com//archives/tag/example/</loc>
+<loc>https://0x68k.com//archives/tag/drafts/</loc>
+</url>
+<url>
+<loc>https://0x68k.com//archives/tag/publishing/</loc>
 </url>
 <url>
 <loc>https://0x68k.com//archives/category/amiga/</loc>
@@ -500,8 +503,5 @@
 </url>
 <url>
 <loc>https://0x68k.com//archives/category/consulting/</loc>
-</url>
-<url>
-<loc>https://0x68k.com//archives/category/example/</loc>
 </url>
 </urlset>
